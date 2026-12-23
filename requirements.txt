@@ -1,0 +1,7 @@
+streamlit
+requests
+SpeechRecognition
+gTTS
+pypdf
+scikit-learn
+pillow
